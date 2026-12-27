@@ -1,0 +1,37 @@
+docs/product.md
+  s_2ac1348a8d9278::t_2751f8715fd695 34-37
+  s_2ac1348a8d9278::t_67e9572b0f511e 14-16
+  s_2ac1348a8d9278::t_ed00ecc190e829 1-2,5,7-13,17-33,38-65,69-89
+  s_2ac1348a8d9278::t_7e5a94ade2c294 66-68
+  s_2ac1348a8d9278::t_3f965014a5cfc9 3-4,6
+docs/video-processing.md
+  s_2ac1348a8d9278::t_b410a64353d776 1-64
+README.md
+  s_2ac1348a8d9278::t_e0aa5ecbe3dffc 1-2,5,12-14
+  s_2ac1348a8d9278::t_b4c04345f48cb3 3-4,8-11,15-16
+  s_2ac1348a8d9278::t_c0b932e8c73d64 6-7
+skill/SKILL.md
+  s_2ac1348a8d9278::t_bef4620fe8fd04 1-28,32-146
+  s_2ac1348a8d9278::t_afe0fe25837b17 29-31
+docs/research-2026-11-30.md
+  s_2ac1348a8d9278::t_8870d4dd38bbf5 1-78,80-84,86-87,89-320
+  s_2ac1348a8d9278::t_29cea218e7bebb 85
+  s_2ac1348a8d9278::t_bf22723e89ff2d 79
+  s_2ac1348a8d9278::t_e8fb3b2b1d629d 88
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "cb59a0519df915567927bc98e5412c32f2d07029",
+  "prompts": {},
+  "sessions": {
+    "s_2ac1348a8d9278": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "de135990-2c31-4ebf-bf51-6b86a97c2782",
+        "model": "claude-sonnet-5-6"
+      },
+      "human_author": "casterkay <poetrycoder>"
+    }
+  }
+}
