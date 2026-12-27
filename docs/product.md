@@ -63,9 +63,16 @@ processing worker on a container host; Better Auth API keys.
 ## Slide skill
 
 The service returned video metadata, segments (transcript, content type, keyframe) and a
-suggested outline, and the skill had the agent write one HTML file from them. The
-[current skill](../skill/SKILL.md) keeps the deck format and has the agent get captions
-and frames itself.
+suggested outline. The skill had the agent write one HTML file:
+
+- reveal.js 5.1 from jsDelivr, with the highlight and notes plugins, so it needs a
+  network connection to open despite being one file.
+- Slide types: title, content bullets, code, keyframe image, summary, section divider.
+- Each segment's transcript goes into `<aside class="notes">` as speaker notes.
+- Iteration is plain file editing; PDF export is `?print-pdf` and print.
+
+The [current skill](../skill/SKILL.md) keeps the deck format and has the agent get
+captions and frames itself.
 
 ## Positioning tried on the landing page
 
